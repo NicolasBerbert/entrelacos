@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Identidade Entrelaços Atelier</title>
+<link rel="icon" href="logo/avatar.svg"><link rel="stylesheet" href="tokens.css">
+<style>
+/* VOICE ocasião, calma e íntima
+   IDEA o manual é uma mesa posta: toalha xadrez, jogo americano pespontado, prato
+   PICTURE capa: jogo americano com o logo sobre a trama
+   COLOUR creme, linho, café; as cores vivas só vêm dos produtos
+   TYPE Bellefair + Montserrat
+   LAYOUT faixas largas de cor; no celular, uma coluna */
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--creme);color:var(--cafe);font:400 var(--t-corpo)/1.6 var(--texto);overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p,figure,ul{margin:0}
+h2{font:400 var(--t-2)/1.08 var(--titulo);max-width:22ch;text-wrap:balance}
+h3{font:400 var(--t-3)/1.2 var(--titulo)}
+p{max-width:62ch}
+ul{padding-left:1.1em}
+li+li{margin-top:.4em}
+.n{font-size:var(--t-nota);color:var(--fendi);line-height:1.5}
+.b{padding:clamp(48px,7vw,104px) max(5vw,20px)}
+.b>div{max-width:1240px;margin:auto;display:grid;gap:clamp(28px,4vw,52px)}
+.linho{background:var(--linho)}
+.linho .n{color:var(--cafe)}
+.cafe{background:var(--cafe);color:var(--creme)}
+.cafe .n{color:var(--linho)}
+.abre{display:grid;gap:16px;align-content:start}
+@media(min-width:900px){.b>div>.abre:first-child{grid-template-columns:1fr 1fr;gap:40px;align-items:end}.regras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}.regras li+li{margin:0}}
+.regras{list-style:none;padding:0}
+.regras li{border-top:2px dashed #59463a66;padding-top:14px}
+.g2,.g3{display:grid;gap:clamp(20px,3vw,40px)}
+@media(min-width:680px){.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.f{border-radius:var(--raio-foto);width:100%;object-fit:cover;aspect-ratio:4/5}
+/* capa */
+.capa{--s:clamp(34px,5vw,72px);min-height:min(100svh,900px);display:grid;place-items:center;padding:clamp(28px,6vw,88px)}
+.capa>div{background:var(--creme);width:min(1040px,100%);padding:clamp(72px,11vw,150px) clamp(36px,8vw,120px);display:grid;gap:clamp(32px,4vw,56px);justify-items:center;text-align:center;box-shadow:0 2px 0 #59463a26,0 10px 24px #59463a1f}
+.capa img{width:min(760px,100%)}
+.capa p{font:400 clamp(1.35rem,2.4vw,1.9rem)/1.3 var(--titulo)}
+/* origem */
+.par{display:grid;grid-template:100%/1fr 1fr;border-radius:var(--raio-foto);overflow:hidden;aspect-ratio:2/1.15}
+.par>*{width:100%;height:100%;object-fit:cover}
+.org{display:grid;gap:14px;align-content:start}
+.cx{display:grid;place-items:center}
+/* logo */
+.lg{display:grid;place-items:center;padding:clamp(40px,6vw,80px) 10%;border-radius:var(--raio-foto)}
+.lg img{width:100%;max-width:440px}
+.lados{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:680px){.lados{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.lados figure{display:grid;gap:10px;align-content:start}
+.lados .lg{padding:28px;min-height:190px}
+/* cores */
+.cores{display:grid;grid-template-columns:5fr 3fr 2fr;border-radius:var(--raio-foto);overflow:hidden}
+.cor{border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:22px;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
+.cor b{font:400 1.7rem/1.1 var(--titulo)}
+.cor span{font-size:var(--t-nota)}
+.cor:focus-visible{outline:3px solid var(--mostarda);outline-offset:-6px}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:14px}
+.mini .cor{min-height:0;padding:0;background:none;justify-content:flex-start;gap:4px}
+.mini i{display:block;width:100%;height:76px;border-radius:8px}
+@media(max-width:600px){.cores{grid-template-columns:1fr}.cor{min-height:140px}}
+table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:12px 14px 12px 0;border-bottom:1px solid #59463a38;vertical-align:baseline;font-weight:400}
+tr:last-child>*{border-bottom:0}
+/* tipo */
+.frase{font:400 var(--t-1)/1.04 var(--titulo);max-width:15ch;text-wrap:balance}
+.alf{font:400 1.9rem/1.3 var(--titulo);overflow-wrap:anywhere}
+.alf.m{font:300 1.5rem/1.45 var(--texto)}
+.ad{display:grid;grid-template-columns:.5625fr .8fr;gap:clamp(12px,2vw,24px);max-width:980px}
+.ad img{width:100%;border-radius:var(--raio-foto)}
+.ad figure{display:grid;gap:10px;align-content:start}
+/* voz */
+.falas{display:grid;gap:clamp(22px,3vw,40px)}
+@media(min-width:760px){.falas{grid-template-columns:1fr 1fr}}
+.falas p{font:400 clamp(1.7rem,3vw,2.5rem)/1.15 var(--titulo);max-width:30ch}
+/* mesas */
+.mesas{display:grid;gap:clamp(24px,3vw,40px) clamp(16px,2.4vw,32px);grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:800px){.mesas{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mesa{display:grid;gap:8px;align-content:start}
+.mesa .trama{--s:9px;height:36px;border-radius:6px}
+.precos td:last-child{white-space:nowrap;text-align:right;padding-right:0}
+/* aplicações */
+.ap{display:grid;gap:24px;align-items:start}
+@media(min-width:760px){.ap{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:759px){.ap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ap figure{display:grid;gap:12px;container-type:inline-size}
+.st{aspect-ratio:9/16;border-radius:14px;overflow:hidden;position:relative}
+.s1{display:grid;grid-template-columns:73% 27%}
+.s1>img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.s1>div{background:var(--linho);color:var(--cafe);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4cqw;padding:2cqw}
+.s1 span{font:300 5.4cqw/1.1 var(--texto);text-align:center}
+.s1 b{font:400 17cqw/1 var(--titulo);writing-mode:vertical-rl;letter-spacing:.06em}
+.s2{background:var(--linho);color:var(--cafe);padding:15cqw 12cqw;display:flex;flex-direction:column;justify-content:space-between;outline-offset:-5cqw}
+.s2 div{font:400 8.4cqw/1.1 var(--titulo)}
+.s2 small{display:block;font:400 4.4cqw/1.4 var(--texto)}
+.s2 img{width:24cqw}
+.tag{background:var(--creme);color:var(--cafe);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:12cqw 14cqw 18cqw;outline-offset:-5cqw}
+.tag::before{content:"";width:8cqw;aspect-ratio:1;border-radius:50%;background:var(--cafe);margin-top:6cqw}
+.tag img{width:46cqw}
+.tag span{font:400 8cqw/1.15 var(--titulo);text-align:center}
+.car{background:var(--creme);display:grid;grid-template-rows:26% 1fr}
+.car .trama{--s:8cqw;--a:var(--rosa);--b:var(--mostarda)}
+.car>div:last-child{padding:11cqw;display:flex;flex-direction:column;justify-content:space-between}
+.car p{font:400 11.5cqw/1.1 var(--titulo);color:var(--cafe)}
+.car img{width:62cqw}
+</style></head><body>
+
+<header class="capa trama"><div class="pesponto"><h1 style="width:100%;display:grid;justify-items:center"><img src="logo/logo-cafe.svg" alt="Entrelaços Atelier"></h1><p>Identidade visual para receber à mesa</p></div></header>
+
+<section class="b"><div>
+<div class="abre"><h2>Tudo já estava na mesa</h2><p>A identidade não inventa símbolos. Ela usa três coisas que o ateliê já faz e já mostra: o prato do logo, o xadrez do primeiro kit e a costura aparente dos jogos americanos.</p></div>
+<div class="g3">
+<div class="org"><div class="par"><img src="fotos/tratadas/vichy-azul.jpg" alt="Prato visto de cima com guardanapo azul"><div class="cx linho"><img src="logo/simbolo-cafe.svg" alt="Símbolo do prato com ramo" style="width:68%;height:auto"></div></div><h3>O prato</h3><p>O “O” do logo é um prato visto de cima, com um ramo na borda. Sozinho, vira o símbolo da marca.</p></div>
+<div class="org"><div class="par"><img src="fotos/tratadas/xadrez-rosa-b.jpg" alt="Jogo americano xadrez rosa e mostarda" style="object-position:80% 85%"><div class="trama" style="--a:var(--rosa);--b:var(--mostarda);--s:26px"></div></div><h3>A trama</h3><p>Dois fios se cruzam, como mãe e filha na criação da marca. Cada mesa ganha a trama das suas próprias cores.</p></div>
+<div class="org"><div class="par"><img src="fotos/tratadas/folhagem-marinho-b.jpg" alt="Jogo americano marinho com costura clara" style="object-position:0 80%"><div class="pesponto" style="background:var(--marinho);color:#fff"></div></div><h3>O pesponto</h3><p>A linha tracejada por dentro da borda. Emoldura o que é importante: um preço, um recado, um convite.</p></div>
+</div></div></section>
+
+<section class="b linho"><div>
+<div class="abre"><h2>O logo continua o mesmo, agora em vetor</h2><p>O arquivo do Instagram tem só 150 px, então ele foi redesenhado para funcionar em qualquer tamanho. Se o ateliê tiver o arquivo original, ele substitui este.</p></div>
+<div class="g2"><div class="lg" style="background:var(--creme)"><img src="logo/logo-cafe.svg" alt="Logo café sobre creme"></div><div class="lg cafe"><img src="logo/logo-creme.svg" alt="Logo creme sobre café"></div></div>
+<div class="lados"><figure><div class="lg" style="background:var(--creme)"><img src="fotos/originais/logo-instagram-150px.png" alt="Referência: o logo atual do Instagram" style="width:150px;max-width:100%"></div><figcaption class="n">Referência: o logo atual do Instagram</figcaption></figure><figure><div class="lg" style="background:var(--creme)"><img src="logo/logotipo-cafe.svg" alt="Logotipo: abaixo de 200 px de largura, sem “atelier”" style=""></div><figcaption class="n">Logotipo: abaixo de 200 px de largura, sem “atelier”</figcaption></figure><figure><div class="lg" style="background:var(--creme)"><img src="logo/simbolo-cafe.svg" alt="Símbolo: etiqueta, selo, carimbo" style="width:120px"></div><figcaption class="n">Símbolo: etiqueta, selo, carimbo</figcaption></figure><figure><div class="lg" style="background:var(--creme)"><img src="logo/avatar.svg" alt="Avatar: perfil e ícone do site" style="width:120px;border-radius:50%"></div><figcaption class="n">Avatar: perfil e ícone do site</figcaption></figure></div>
+<ul class="regras"><li>Deixe ao redor do logo um espaço livre igual a meio prato.</li><li>Use só em café, linho ou creme. As cores dos produtos não entram no logo.</li><li>Sobre foto, coloque o logo em uma faixa lisa, nunca direto na imagem.</li></ul>
+</div></section>
+
+<section class="b"><div>
+<div class="abre"><h2>A marca é neutra. A cor vem da mesa</h2><p>Creme, linho e café foram medidos no logo e nos posts. Ocupam quase tudo e deixam os tecidos aparecerem. Clique em uma cor para copiar o código.</p></div>
+<div class="cores pesp"><button class="cor" data-c="#F5EBE2" style="background:#FFFDFA;background:linear-gradient(#F5EBE2,#F5EBE2);box-shadow:inset 0 0 0 1px #59463a26"><b>Creme</b><span>#F5EBE2</span><span>Fundo principal</span></button><button class="cor" data-c="#DAC9B6" style="background:#DAC9B6"><b>Linho</b><span>#DAC9B6</span><span>Faixas e blocos</span></button><button class="cor" data-c="#59463A" style="background:#59463A;color:#F5EBE2"><b>Café</b><span>#59463A</span><span>Textos e logo</span></button></div>
+<div class="g2"><div class="abre"><h3>Cores de apoio</h3><div class="mini" id="apoio"></div><p class="n">Café é legível sobre linho (5,5:1) e sobre creme (7,6:1). Linho nunca vai como texto sobre creme.</p></div>
+<div class="abre"><h3>Cores da mesa</h3><div class="mini" id="cm"></div><p class="n">Saíram das fotos dos produtos e só aparecem ao lado deles: na trama, em um detalhe, nunca em texto ou botão.</p></div></div>
+</div></section>
+
+<section class="b cafe"><div>
+<p class="frase">Uma nova história começa à mesa.</p>
+<div class="g2"><div class="abre"><h3>Bellefair, para títulos</h3><p class="alf">Aa Bb Cc Çç Dd Ee Ãã Õõ 1234567890</p><p class="n">Tem o mesmo desenho de traço fino e grosso das letras do logo. Sempre em peso normal, acima de 22 px.</p></div><div class="abre"><h3>Montserrat, para todo o resto</h3><p class="alf m">Aa Bb Cc Çç Dd Ee Ãã Õõ 1234567890</p><p class="n">Já é a fonte dos posts. Use 400 para texto e 600 para preços e botões. A versão ultrafina dos posts some na tela do celular, por isso fica de fora.</p></div></div>
+<p class="n">A letra manuscrita existe só na palavra “atelier” do logo. As duas fontes são gratuitas no Google Fonts.</p>
+</div></section>
+
+<section class="b"><div>
+<div class="abre"><h2>Clarear, aproximar e tirar o fundo escuro</h2><p>As fotos têm bons produtos e luz amarela, com cadeiras e paredes pretas em volta. O tratamento abaixo já foi aplicado em 14 imagens.</p></div>
+<div class="ad"><figure><img src="fotos/originais/story-07-poa-laco-a.jpg" alt="Foto original da mesa de poá"><figcaption class="n">Como está no destaque</figcaption></figure><figure><img src="fotos/tratadas/poa-laco-a.jpg" alt="Foto tratada da mesa de poá"><figcaption class="n">Tratada: recorte 4:5, sombras abertas, branco corrigido</figcaption></figure></div>
+<ul class="regras"><li>Nas próximas fotos, use luz de janela, durante o dia, com a lâmpada da sala apagada.</li><li>Fotografe de cima ou a 45 graus, com o tecido ocupando mais da metade do quadro.</li><li>Para cada mesa, faça uma foto geral, uma do prato e uma da costura de perto.</li></ul>
+</div></section>
+
+<section class="b linho"><div>
+<div class="abre"><h2>Fala de encontro antes de falar de produto</h2><p>A voz do ateliê já está pronta nos posts: carinhosa, calma, em frases curtas. Estas são as melhores para reaproveitar.</p></div>
+<div class="falas"><p>O amor está servido.</p><p>Receber é uma forma de expressar cuidado.</p><p>E existem mesas que alimentam a vida.</p><p>“Preparei tudo para te receber.”</p></div>
+<ul class="regras"><li>Comece pelo momento (café sem pressa, almoço de domingo) e depois mostre a peça.</li><li>Na hora do preço, seja direta: peça, valor, como comprar.</li><li>Evite “luxo”, “exclusivo” e “imperdível”. O ateliê é de mãe e filha, e soa assim.</li></ul>
+</div></section>
+
+<section class="b"><div>
+<div class="abre"><h2>Nove mesas, cada uma com a sua trama</h2><p>O que está no destaque “Disponíveis”. Os nomes são sugestões, descrevendo o que aparece nas fotos.</p></div>
+<div class="mesas" id="mesas"></div>
+<div class="g2"><h3 style="font-size:var(--t-2)">Preços publicados</h3><table class="precos"><tr><td>Jogo americano</td><td>a partir de R$ 24,90</td></tr><tr><td>Guardanapo</td><td>a partir de R$ 19,90</td></tr><tr><td>Trilho de mesa</td><td>a partir de R$ 44,90</td></tr><tr><td>Porta-guardanapo</td><td>a partir de R$ 10,00</td></tr><tr><td colspan="2" style="text-align:left;white-space:normal">Preço por unidade. Condições especiais a partir de 4 unidades.</td></tr></table></div>
+</div></section>
+
+<section class="b cafe"><div>
+<h2>A identidade em uso</h2>
+<div class="ap">
+<figure><div class="st s1"><img src="fotos/tratadas/listras-fendi-a.jpg" alt=""><div><span>O amor está</span><b>Servido</b></div></div><figcaption class="n">Story de produto</figcaption></figure>
+<figure><div class="st s2 pesponto"><div>Jogo americano<small>a partir de R$ 24,90</small></div><div>Guardanapo<small>a partir de R$ 19,90</small></div><div>Trilho de mesa<small>a partir de R$ 44,90</small></div><div>Porta-guardanapo<small>a partir de R$ 10,00</small></div><img src="logo/simbolo-cafe.svg" alt=""></div><figcaption class="n">Story de preços</figcaption></figure>
+<figure><div class="st tag pesponto"><img src="logo/simbolo-cafe.svg" alt=""><span>Feito para<br>receber</span></div><figcaption class="n">Etiqueta da peça</figcaption></figure>
+<figure><div class="st car"><div class="trama"></div><div><p>Que esta mesa esteja presente em muitos momentos que mereçam ser lembrados.</p><img src="logo/logotipo-cafe.svg" alt=""></div></div><figcaption class="n">Cartão que vai no pacote, com a trama da mesa comprada</figcaption></figure>
+</div></div></section>
+
+<script>{
+const sw=a=>a.map(([n,c])=>`<button class="cor" data-c="${c}"><i style="background:${c};box-shadow:inset 0 0 0 1px #59463a26"></i><span><strong>${n}</strong></span><span>${c}</span></button>`).join('');
+document.getElementById('apoio').innerHTML=sw([['Louça','#FFFDFA'],['Fendi','#6B5A45']]);
+document.getElementById('cm').innerHTML=sw([['Rosa','#D38CA2'],['Mostarda','#C2A552'],['Marinho','#1E2438'],['Azul','#BFCBE0'],['Sálvia','#B4BA9C'],['Vichy','#96A9C0'],['Madeira','#865427'],['Preto','#1B1A1A'],['Corda','#DCCB9C']]);
+const M=[['xadrez-rosa-b','Xadrez rosa','Jogo americano xadrez, guardanapo cru, porta-guardanapo de flor','#D38CA2','#C2A552'],
+['folhagem-marinho-b','Folhagem marinho','Jogo americano estampado, guardanapo azul, porta-guardanapo de corda','#1E2438','#BFCBE0'],
+['listras-fendi-a','Listras','Peça redonda fendi, trilho, guardanapo listrado, porta-guardanapo de madeira','#6B5A45','#DAC9B6'],
+['poa-laco-b','Poá com laço','Peça redonda de poá, trilho, guardanapo cru dobrado em laço','#7B7264','#FFFDFA'],
+['trama-preto-b','Trançado e preto','Jogo americano de estampa trançada, guardanapo preto, porta-guardanapo de corda','#8B9080','#1B1A1A'],
+['salvia','Sálvia','Jogo americano liso pespontado, guardanapo de poá, porta-guardanapo de flor','#B4BA9C','#E6C66E'],
+['folhagem-fendi-a','Folhagem fendi','Jogo americano dupla face, guardanapo fendi, porta-guardanapo de madeira','#777060','#865427'],
+['vichy-azul','Vichy azul','Jogo americano cru, guardanapo vichy, porta-guardanapo trançado','#96A9C0','#DCCB9C'],
+['cru-preto','Cru e preto','Jogo americano cru pespontado, guardanapo preto, porta-guardanapo de corda','#1B1A1A','#DAC9B6']];
+document.getElementById('mesas').innerHTML=M.map(([f,n,d,a,b])=>`<div class="mesa"><img class="f" src="fotos/tratadas/${f}.jpg" alt="Mesa ${n}"><div class="trama" style="--a:${a};--b:${b}"></div><h3>${n}</h3><p class="n">${d}</p></div>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;navigator.clipboard?.writeText(b.dataset.c).then(()=>{const s=[...b.querySelectorAll('span')].find(x=>x.textContent===b.dataset.c);if(s){s.textContent='Copiado';setTimeout(()=>s.textContent=b.dataset.c,1200)}}).catch(()=>{})});
+}</script>
+</body></html>

@@ -1,0 +1,26 @@
+/* Entrelaços Atelier: tokens da identidade visual */
+@import url('https://fonts.googleapis.com/css2?family=Bellefair&family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap');
+:root{
+  /* Base: medida nos posts e no logo do Instagram */
+  --creme:#F5EBE2;   /* fundo do logo: fundo principal */
+  --linho:#DAC9B6;   /* fundo dos posts: faixas e blocos */
+  --cafe:#59463A;    /* texto dos posts: textos, logo, fundos escuros */
+  /* Apoio: criados para completar a base */
+  --louca:#FFFDFA;   /* superfícies sobre o creme */
+  --fendi:#6B5A45;   /* texto secundário */
+  /* Mesa: medidas nas fotos dos produtos, só entram junto do produto */
+  --rosa:#D38CA2; --mostarda:#C2A552; --marinho:#1E2438; --azul:#BFCBE0;
+  --salvia:#B4BA9C; --vichy:#96A9C0; --madeira:#865427; --preto:#1B1A1A; --corda:#DCCB9C;
+  /* Tipografia */
+  --titulo:'Bellefair','Cormorant Garamond',Georgia,serif;
+  --texto:'Montserrat','Segoe UI',Arial,sans-serif;
+  --t-1:clamp(2.75rem,6vw,5rem); --t-2:clamp(2.1rem,3.6vw,3.1rem); --t-3:1.5rem; --t-corpo:1.0625rem; --t-nota:.875rem;
+  /* Espaço e forma */
+  --e-1:8px; --e-2:16px; --e-3:24px; --e-4:48px; --e-5:96px;
+  --raio-foto:12px; /* o mesmo canto arredondado do carrossel do kit xadrez */
+}
+/* Trama: dois fios que se cruzam. Troque --a e --b pelas cores da mesa. */
+.trama{--a:var(--linho);--b:var(--linho);--s:22px;background-color:var(--creme);
+  background-image:repeating-linear-gradient(90deg,color-mix(in srgb,var(--a) 62%,transparent) 0 var(--s),transparent 0 calc(var(--s)*2)),repeating-linear-gradient(0deg,color-mix(in srgb,var(--b) 62%,transparent) 0 var(--s),transparent 0 calc(var(--s)*2))}
+/* Pesponto: a costura aparente da borda do jogo americano */
+.pesponto{outline:2px dashed color-mix(in srgb,currentColor 45%,transparent);outline-offset:-16px}
